@@ -45,7 +45,7 @@
                 {"name": "lamp_manual_light_intensity",         "type": "uint8_t",  "start":  9, "length":  7, "range" : [0, 100],  "getters": ["act", "hmi", "com"], "comment": "the lamp manual light intensity"},
                 {"name": "system_status",                       "type": "uint8_t",  "start": 16, "length":  2, "values": "system",  "getters": ["hmi", "com"],        "comment": "the system status"},
                 {"name": "nvm_status",                          "type": "uint8_t",  "start": 18, "length":  1, "values": "status",  "getters": ["hmi", "com"],        "comment": "the EEPROM status"},
-                {"name": "hmi_status",                          "type": "uint8_t",  "start": 19, "length":  2, "values": "hmisys",  "getters": ["hmi", "com"],        "comment": "the hmi status"},
+                {"name": "hmi_node_status",                     "type": "uint8_t",  "start": 19, "length":  2, "values": "hmisys",  "getters": ["hmi", "com"],        "comment": "the hmi status"},
                 {"name": "calibrate_light_state",               "type": "uint8_t",  "start": 21, "length":  1, "values": "astate",  "getters": ["sns", "hmi", "com"], "comment": "the light system calibration signal"},
                 {"name": "light_possible_max", "default": 50,   "type": "uint16_t", "start": 22, "length": 12, "range" : [0, 4095], "getters": ["sns", "hmi", "com"], "comment": "the LDR value when the lamp is completely on and there is environment light"},
                 {"name": "light_possible_min", "default": 4000, "type": "uint16_t", "start": 34, "length": 12, "range" : [0, 4095], "getters": ["sns", "hmi", "com"], "comment": "the LDR value when the lamp is completely off and there is no environment light"}
@@ -94,7 +94,7 @@
                 {"name": "water_level_status",        "type": "uint8_t",  "start": 44, "length":  1, "values": "status",    "getters": ["act", "hmi", "com", "sns"], "comment": "the water level sensor status"},
                 {"name": "soil_moisture",             "type": "uint8_t",  "start": 45, "length":  7, "range" : [0, 100],    "getters": ["act", "hmi", "com"],        "comment": "the soil moisture"},
                 {"name": "soil_moisture_status",      "type": "uint8_t",  "start": 52, "length":  1, "values": "status",    "getters": ["act", "hmi", "com", "sns"], "comment": "the soil moisture sensor status"},
-                {"name": "node_status",               "type": "uint8_t",  "start": 53, "length":  2, "values": "snssys",    "getters": ["hmi", "com", "sns"],        "comment": "the sensor node status"}
+                {"name": "sns_node_status",           "type": "uint8_t",  "start": 53, "length":  2, "values": "snssys",    "getters": ["hmi", "com", "sns"],        "comment": "the sensor node status"}
             ]
         },
         {
@@ -111,7 +111,7 @@
                 {"name": "heater_status",        "type": "uint8_t", "start": 13, "length": 1, "values": "status", "getters": ["com", "hmi", "act"],        "comment": "the heating element status"},
                 {"name": "window_state",         "type": "uint8_t", "start": 14, "length": 1, "values": "wstate", "getters": ["com", "hmi"],               "comment": "the window state"},
                 {"name": "window_status",        "type": "uint8_t", "start": 15, "length": 1, "values": "status", "getters": ["com", "hmi", "act"],        "comment": "the window status"},
-                {"name": "node_status",          "type": "uint8_t", "start": 16, "length": 4, "values": "actsys", "getters": ["com", "hmi", "act"],        "comment": "the actuator node status"}
+                {"name": "act_node_status",      "type": "uint8_t", "start": 16, "length": 4, "values": "actsys", "getters": ["com", "hmi", "act"],        "comment": "the actuator node status"}
             ]
         }, 
         {
@@ -126,7 +126,7 @@
                 {"name": "rtc_second",      "type": "uint8_t",  "start": 32, "length":  6, "range" : [0, 59],      "getters": ["com", "hmi"], "comment": "the rtc current second"},
                 {"name": "rtc_status",      "type": "uint8_t",  "start": 38, "length":  2, "values": "system",     "getters": ["com", "hmi"], "comment": "the rtc status"},
                 {"name": "terminal_status", "type": "uint8_t",  "start": 40, "length":  1, "values": "serial",     "getters": ["com", "hmi"], "comment": "the terminal status"},
-                {"name": "com_status",      "type": "uint8_t",  "start": 41, "length":  3, "values": "comsys",     "getters": ["com", "hmi"], "comment": "the communication node status"}
+                {"name": "com_node_status", "type": "uint8_t",  "start": 41, "length":  3, "values": "comsys",     "getters": ["com", "hmi"], "comment": "the communication node status"}
             ]
         }
     ]
