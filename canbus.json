@@ -47,8 +47,8 @@
                 {"name": "nvm_status",                          "type": "uint8_t",  "start": 18, "length":  1, "values": "status",  "getters": ["hmi", "com"],        "comment": "the EEPROM status"},
                 {"name": "hmi_node_status",                     "type": "uint8_t",  "start": 19, "length":  2, "values": "hmisys",  "getters": ["hmi", "com"],        "comment": "the hmi status"},
                 {"name": "calibrate_light_state",               "type": "uint8_t",  "start": 21, "length":  1, "values": "astate",  "getters": ["sns", "hmi", "com"], "comment": "the light system calibration signal"},
-                {"name": "light_possible_max", "default": 4000, "type": "uint16_t", "start": 22, "length": 12, "range" : [0, 4095], "getters": ["sns", "hmi", "com"], "comment": "the LDR value when the lamp is completely on and there is environment light"},
-                {"name": "light_possible_min", "default": 50,   "type": "uint16_t", "start": 34, "length": 12, "range" : [0, 4095], "getters": ["sns", "hmi", "com"], "comment": "the LDR value when the lamp is completely off and there is no environment light"}
+                {"name": "light_possible_max", "default": 2000, "type": "uint16_t", "start": 22, "length": 12, "range" : [0, 4095], "getters": ["sns", "hmi", "com"], "comment": "the LDR value when the lamp is completely on and there is environment light"},
+                {"name": "light_possible_min", "default": 2000, "type": "uint16_t", "start": 34, "length": 12, "range" : [0, 4095], "getters": ["sns", "hmi", "com"], "comment": "the LDR value when the lamp is completely off and there is no environment light"}
             ]
         },
         {
